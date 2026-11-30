@@ -15,8 +15,8 @@
             "id": 331380723,
             "language": "C",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-25T23:31:20Z",
-            "open_issues": 312,
+            "last_commit": "2026-11-30T14:53:49Z",
+            "open_issues": 309,
             "owner": "raspberrypi",
             "repo": "pico-sdk",
             "stars": 5038,
@@ -40,7 +40,7 @@
             "open_issues": 176,
             "owner": "raspberrypi",
             "repo": "pico-examples",
-            "stars": 3980,
+            "stars": 3983,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:44.034Z"
@@ -61,7 +61,7 @@
             "open_issues": 176,
             "owner": "raspberrypi",
             "repo": "pico-examples",
-            "stars": 3980,
+            "stars": 3983,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:44.034Z"
@@ -78,8 +78,8 @@
             "id": 329933755,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-19T14:12:44Z",
-            "open_issues": 93,
+            "last_commit": "2026-11-30T13:04:42Z",
+            "open_issues": 94,
             "owner": "pimoroni",
             "repo": "pimoroni-pico",
             "stars": 1567,
@@ -102,7 +102,7 @@
             "language": "C",
             "license": "NOASSERTION",
             "last_commit": "2026-10-02T09:20:39Z",
-            "open_issues": 17,
+            "open_issues": 18,
             "owner": "raspberrypi",
             "repo": "debugprobe",
             "stars": 1300,
@@ -126,7 +126,7 @@
             "open_issues": 25,
             "owner": "raspberrypi",
             "repo": "pico-micropython-examples",
-            "stars": 1156,
+            "stars": 1157,
             "topics": [
               "raspberry-pi",
               "raspberry-pi-pico"
@@ -150,7 +150,7 @@
             "open_issues": 29,
             "owner": "raspberrypi",
             "repo": "picotool",
-            "stars": 1024,
+            "stars": 1025,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:44.034Z"
@@ -392,7 +392,7 @@
                 "open_issues": 7,
                 "owner": "printnplay",
                 "repo": "Pico-MicroPython",
-                "stars": 64,
+                "stars": 65,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:26:44.034Z"
@@ -696,7 +696,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T16:16:34.848Z",
+    "last_updated": "2026-11-30T20:14:57.089Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curation of Raspberry Pi Pico resources",

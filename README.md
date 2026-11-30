@@ -30,13 +30,13 @@ This is a Curation of Raspberry Pi Pico resources. The Raspberry Pi [Pico](https
 
 ## Software/Tools
 
-* [Pico SDK Repo](https://github.com/raspberrypi/pico-sdk) ⭐ 5,038 | 🐛 312 | 🌐 C | 📅 2026-11-25 - Official Raspberry Pi Pico SDK repository.
-* [Pico Examples](https://github.com/raspberrypi/pico-examples) ⭐ 3,980 | 🐛 176 | 🌐 C | 📅 2026-11-18 - Raspberry Pi Pico SDK examples.
-* [Resetting Pico Flash Memory](https://github.com/raspberrypi/pico-examples/blob/master/flash/nuke/nuke.c) ⭐ 3,980 | 🐛 176 | 🌐 C | 📅 2026-11-18 - 'There is no way to brick the board through software. However, there are some circumstances where you might want to make sure your Flash memory is empty.'
-* [Pimoroni Pico](https://github.com/pimoroni/pimoroni-pico) ⭐ 1,567 | 🐛 93 | 🌐 C | 📅 2026-11-19 - 'Libraries and examples to support Pimoroni Pico add-ons in C++ and MicroPython.'
-* [Picoprobe](https://github.com/raspberrypi/picoprobe) ⭐ 1,300 | 🐛 17 | 🌐 C | 📅 2026-10-02 - 'It is possible to use one Raspberry Pi Pico to debug another Pico. This is possible via picoprobe, an application that allows a Pico to act as a USB → SWD and UART converter.'
-* [Pico MicroPython Examples](https://github.com/raspberrypi/pico-micropython-examples) ⭐ 1,156 | 🐛 25 | 🌐 Python | 📅 2026-10-09 - Raspberry Pi Pico MicroPython examples.
-* [Picotool](https://github.com/raspberrypi/picotool) ⭐ 1,024 | 🐛 29 | 🌐 C++ | 📅 2026-11-11 - 'Picotool is a tool for inspecting RP2040 binaries, and interacting with RP2040 devices when they are in BOOTSEL mode.'
+* [Pico SDK Repo](https://github.com/raspberrypi/pico-sdk) ⭐ 5,038 | 🐛 309 | 🌐 C | 📅 2026-11-30 - Official Raspberry Pi Pico SDK repository.
+* [Pico Examples](https://github.com/raspberrypi/pico-examples) ⭐ 3,983 | 🐛 176 | 🌐 C | 📅 2026-11-18 - Raspberry Pi Pico SDK examples.
+* [Resetting Pico Flash Memory](https://github.com/raspberrypi/pico-examples/blob/master/flash/nuke/nuke.c) ⭐ 3,983 | 🐛 176 | 🌐 C | 📅 2026-11-18 - 'There is no way to brick the board through software. However, there are some circumstances where you might want to make sure your Flash memory is empty.'
+* [Pimoroni Pico](https://github.com/pimoroni/pimoroni-pico) ⭐ 1,567 | 🐛 94 | 🌐 C | 📅 2026-11-30 - 'Libraries and examples to support Pimoroni Pico add-ons in C++ and MicroPython.'
+* [Picoprobe](https://github.com/raspberrypi/picoprobe) ⭐ 1,300 | 🐛 18 | 🌐 C | 📅 2026-10-02 - 'It is possible to use one Raspberry Pi Pico to debug another Pico. This is possible via picoprobe, an application that allows a Pico to act as a USB → SWD and UART converter.'
+* [Pico MicroPython Examples](https://github.com/raspberrypi/pico-micropython-examples) ⭐ 1,157 | 🐛 25 | 🌐 Python | 📅 2026-10-09 - Raspberry Pi Pico MicroPython examples.
+* [Picotool](https://github.com/raspberrypi/picotool) ⭐ 1,025 | 🐛 29 | 🌐 C++ | 📅 2026-11-11 - 'Picotool is a tool for inspecting RP2040 binaries, and interacting with RP2040 devices when they are in BOOTSEL mode.'
 * [Pico C++ Setup Script](https://github.com/raspberrypi/pico-setup/blob/master/pico_setup.sh) ⭐ 131 | 🐛 11 | 🌐 Shell | 📅 2026-10-27 - A BASH script for setting up the Pico C++ toolchain on your device.
 * [Pico-Stub](https://github.com/cpwood/Pico-Stub) ⭐ 32 | 🐛 5 | 🌐 Python | 📅 2021-05-03 - MicroPython stubs; 'allowing you to benefit from Python code linting and autocompletion in Visual Studio Code.'
 * [Thonny IDE](https://github.com/raspberrypi/thonny-pico) - Thonny IDE support for the Pico.
@@ -64,7 +64,7 @@ This is a Curation of Raspberry Pi Pico resources. The Raspberry Pi [Pico](https
 * [Pico LoRaWAN](https://github.com/sandeepmistry/pico-lorawan) ⭐ 168 | 🐛 5 | 🌐 C | 📅 2025-03-17 - Enable LoRaWAN communications on your Raspberry Pi Pico or any RP2040 based board.
 * [Buzzer Music](https://github.com/james1236/buzzer_music) ⭐ 111 | 🐛 4 | 🌐 Python | 📅 2024-10-27 - Raspberry Pi Pico / Micropython library to play music through one or more buzzers.
 * [Pico Lib for NeoPixels](https://github.com/benevpi/pico_python_ws2812b) ⭐ 90 | 🐛 3 | 🌐 Python | 📅 2021-11-08 - A Raspberry Pi Pico library for using NeoPixels (WS2812b LEDs).
-* [Pico Invaders](https://github.com/printnplay/Pico-MicroPython/blob/main/picoinvaders.py) ⭐ 64 | 🐛 7 | 🌐 Python | 📅 2022-07-07 - Space Invaders port for the Raspberry Pi Pico.
+* [Pico Invaders](https://github.com/printnplay/Pico-MicroPython/blob/main/picoinvaders.py) ⭐ 65 | 🐛 7 | 🌐 Python | 📅 2022-07-07 - Space Invaders port for the Raspberry Pi Pico.
 * [Pico W Webserver Example](https://github.com/krzmaz/pico-w-webserver-example) ⭐ 64 | 🐛 9 | 🌐 C++ | 📅 2024-03-17 - Example implementation of a blazingly fast web server on Pico W using Pico C SDK.
 * [Pico WiFi Driver](https://github.com/myvobot/pi_pico_wifi_driver) ⭐ 50 | 🐛 2 | 🌐 Python | 📅 2021-12-09 - A simple driver using AT command to access WiFi on the Pico.
 * [Balloon Tracking](http://www.daveakerman.com/?p=2737) - Dave Akerman creates a Raspberry Pi Pico weather balloon tracking device. Code is available at <https://github.com/daveake/pico-tracker> ⭐ 48 | 🐛 1 | 🌐 C | 📅 2021-02-16
@@ -92,4 +92,4 @@ This is a Curation of Raspberry Pi Pico resources. The Raspberry Pi [Pico](https
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
