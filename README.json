@@ -15,11 +15,11 @@
             "id": 331380723,
             "language": "C",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-30T14:53:49Z",
-            "open_issues": 309,
+            "last_commit": "2026-12-01T11:34:48Z",
+            "open_issues": 308,
             "owner": "raspberrypi",
             "repo": "pico-sdk",
-            "stars": 5038,
+            "stars": 5039,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:44.034Z"
@@ -105,7 +105,7 @@
             "open_issues": 18,
             "owner": "raspberrypi",
             "repo": "debugprobe",
-            "stars": 1300,
+            "stars": 1301,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:44.034Z"
@@ -150,7 +150,7 @@
             "open_issues": 29,
             "owner": "raspberrypi",
             "repo": "picotool",
-            "stars": 1025,
+            "stars": 1026,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:44.034Z"
@@ -221,7 +221,7 @@
                 "open_issues": 8,
                 "owner": "raspberrypi",
                 "repo": "pico-tflmicro",
-                "stars": 757,
+                "stars": 758,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:26:44.034Z"
@@ -570,7 +570,7 @@
                 "open_issues": 1,
                 "owner": "m12t",
                 "repo": "blindr",
-                "stars": 18,
+                "stars": 19,
                 "topics": [
                   "3d-printing",
                   "c",
@@ -696,7 +696,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T20:14:57.089Z",
+    "last_updated": "2026-12-02T04:29:01.379Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curation of Raspberry Pi Pico resources",
